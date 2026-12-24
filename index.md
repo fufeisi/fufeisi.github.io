@@ -9,7 +9,6 @@ home: true
     <div class="home-intro">
       <h1>Feisi Fu</h1>
       <p class="home-role">Machine Learning Engineer<br><span>E-commerce Search</span></p>
-      <p class="home-tenure">Apr 2024 - Present</p>
     </div>
 
     <aside class="home-interests" aria-labelledby="interests-title">
