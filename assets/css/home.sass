@@ -126,38 +126,26 @@ body > header
 .home-experience
   padding-top: 1.65rem
 
-.home-experience > h2
-  margin: 0 0 0.3rem
-  padding-left: 0.75rem
-  border-left: 4px solid $teal
-  font-size: 1.35rem
-  line-height: 1.2
-
-.home-work-topic
-  margin: 0 0 0.9rem
-  padding-left: 1rem
+.home-work-label
+  margin: 0 0 0.25rem
   color: $muted
+  font-size: 0.875rem
+  font-weight: 600
+
+.home-experience > h2
+  margin: 0 0 1.15rem
+  font-size: 1.5rem
+  line-height: 1.2
 
 .home-work-grid
   display: grid
   grid-template-columns: repeat(2, minmax(0, 1fr))
-  align-items: stretch
-  gap: 1rem
+  gap: 2rem
 
 .home-work-item
-  box-sizing: border-box
-  display: flex
   min-width: 0
-  flex-direction: column
-  padding: 1.1rem 1.2rem
-  border: 1px solid $line
-  border-top: 3px solid $teal
-  border-radius: 4px
-  background: #f7faf9
-
-.home-work-item:nth-child(2)
-  border-top-color: $coral
-  background: #fff9f5
+  padding-top: 0.9rem
+  border-top: 1px solid $line
 
 .home-work-item h3
   margin: 0 0 0.6rem
@@ -166,8 +154,10 @@ body > header
 
 .home-work-item h3 a
   color: inherit
-  text-decoration: underline
   text-underline-offset: 0.18em
+
+.home-work-item h3 a span
+  color: #0c726b
 
 .home-work-item p
   max-width: 68ch
@@ -186,19 +176,14 @@ body > header
   .home-role span
     color: #59c5b4
 
-  .home-work-topic
+  .home-work-label
     color: #b3c0c2
 
   .home-work-item
     border-color: #414e52
-    background: #262a2d
 
-  .home-work-item
-    border-top-color: #59c5b4
-
-  .home-work-item:nth-child(2)
-    border-top-color: #f0a07a
-    background: #2a2928
+  .home-work-item h3 a span
+    color: #59c5b4
 
   .home-profile .home-interests
     border-left-color: #414e52
@@ -255,10 +240,7 @@ body > header
 
   .home-work-grid
     grid-template-columns: minmax(0, 1fr)
-
-  .home-work-item
-    min-height: 0
-    padding: 1rem
+    gap: 1.2rem
 
   .home-profile .home-interests ul
     display: grid
