@@ -8,7 +8,7 @@ home: true
     <img class="home-portrait" src="/Feisi_Fu.JPG" alt="Portrait of Feisi Fu" width="256" height="256">
     <div class="home-intro">
       <h1>Feisi Fu</h1>
-      <p class="home-role">Machine Learning Engineer<br><span>E-commerce Search</span></p>
+      <p class="home-role">Machine Learning Engineer<br><span>TikTok E-commerce Search</span></p>
     </div>
 
     <aside class="home-interests" aria-labelledby="interests-title">
