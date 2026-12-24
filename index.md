@@ -32,8 +32,7 @@ home: true
   </section>
 
   <section class="home-experience" aria-labelledby="current-work-title">
-    <p class="home-work-label">Current Work</p>
-    <h2 id="current-work-title">E-commerce Search</h2>
+    <h2 id="current-work-title">Current Work</h2>
     <div class="home-work-grid">
       <section class="home-work-item">
         <h3><a href="{{ '/resources/search-retrieval/' | relative_url }}">Retrieval Models <span aria-hidden="true">&rarr;</span></a></h3>
