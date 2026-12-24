@@ -33,13 +33,14 @@ home: true
 
   <section class="home-experience" aria-labelledby="current-work-title">
     <h2 id="current-work-title">Current Work</h2>
+    <p class="home-work-topic">E-commerce Search</p>
     <div class="home-work-grid">
       <section class="home-work-item">
-        <h3>Retrieval Models</h3>
+        <h3><a href="{{ '/resources/search-retrieval/' | relative_url }}">Retrieval Models</a></h3>
         <p>Built a high-throughput retrieval system handling 1K+ QPS for e-commerce search, retrieving relevant products, videos, and LIVE shopping streams for personalized queries and feeding candidates into downstream ranking models.</p>
       </section>
       <section class="home-work-item">
-        <h3>Relevance Models</h3>
+        <h3><a href="{{ '/resources/search-relevance/' | relative_url }}">Relevance Models</a></h3>
         <p>Developed SLM-based relevance models for e-commerce search ranking to predict product relevance through deep semantic understanding of query-item similarity, surfacing products that better match user search intent.</p>
       </section>
     </div>
