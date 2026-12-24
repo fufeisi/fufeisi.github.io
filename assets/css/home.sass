@@ -134,12 +134,19 @@ body > header
 .home-work-grid
   display: grid
   grid-template-columns: repeat(2, minmax(0, 1fr))
-  gap: 2rem
+  gap: 1rem
 
 .home-work-item
   min-width: 0
-  padding-top: 0.9rem
-  border-top: 1px solid $line
+  padding: 1.1rem 1.2rem
+  border: 1px solid $line
+  border-top: 3px solid $teal
+  border-radius: 4px
+  background: #f7faf9
+
+.home-work-item:nth-child(2)
+  border-top-color: $coral
+  background: #fff9f5
 
 .home-work-item h3
   margin: 0 0 0.6rem
@@ -172,6 +179,12 @@ body > header
 
   .home-work-item
     border-color: #414e52
+    border-top-color: #59c5b4
+    background: #262a2d
+
+  .home-work-item:nth-child(2)
+    border-top-color: #f0a07a
+    background: #2a2928
 
   .home-work-item h3 a span
     color: #59c5b4
@@ -231,7 +244,9 @@ body > header
 
   .home-work-grid
     grid-template-columns: minmax(0, 1fr)
-    gap: 1.2rem
+
+  .home-work-item
+    padding: 1rem
 
   .home-profile .home-interests ul
     display: grid
